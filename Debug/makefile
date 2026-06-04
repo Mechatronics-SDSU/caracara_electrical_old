@@ -64,8 +64,8 @@ all: main-build
 main-build: Central\ MCU\ Rev\ A\ Red\ Board\ Depth\ Sensor.elf secondary-outputs
 
 # Tool invocations
-Central\ MCU\ Rev\ A\ Red\ Board\ Depth\ Sensor.elf Central\ MCU\ Rev\ A\ Red\ Board\ Depth\ Sensor.map: $(OBJS) $(USER_OBJS) /Users/henryto/Downloads/Central\ MCU\ Rev\ A\ Red\ Board\ Depth\ Sensor/STM32G474RBTX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "Central MCU Rev A Red Board Depth Sensor.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"/Users/henryto/Downloads/Central MCU Rev A Red Board Depth Sensor/STM32G474RBTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Central MCU Rev A Red Board Depth Sensor.map" -Wl,--gc-sections -static -u _printf_float --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Central\ MCU\ Rev\ A\ Red\ Board\ Depth\ Sensor.elf Central\ MCU\ Rev\ A\ Red\ Board\ Depth\ Sensor.map: $(OBJS) $(USER_OBJS) /home/tyoung/caracara_electrical_old/STM32G474RBTX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "Central MCU Rev A Red Board Depth Sensor.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"/home/tyoung/caracara_electrical_old/STM32G474RBTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Central MCU Rev A Red Board Depth Sensor.map" -Wl,--gc-sections -static -u _printf_float --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 
